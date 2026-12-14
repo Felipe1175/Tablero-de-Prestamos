@@ -25,7 +25,7 @@ export async function api<T = any>(path: string, opts: RequestInit & { json?: un
 export function categoryIcon(category: string) {
   const c = (category || "").toLowerCase();
   if (c.startsWith("tabla")) return "🟩";
-  if (c.startsWith("regla")) return "📐";
+  if (c.startsWith("regla")) return "📏";
   return "🛠️";
 }
 
